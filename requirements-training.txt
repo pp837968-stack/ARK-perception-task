@@ -1,0 +1,2 @@
+ultralytics[export-litert]==8.4.263
+PyYAML

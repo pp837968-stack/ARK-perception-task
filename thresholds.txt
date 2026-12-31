@@ -1,0 +1,6 @@
+Confidence = 0.25 | Objects = 39 | Decimals = 10 | Minus signs = 0
+Confidence = 0.4 | Objects = 38 | Decimals = 9 | Minus signs = 0
+Confidence = 0.5 | Objects = 38 | Decimals = 9 | Minus signs = 0
+Confidence = 0.6 | Objects = 37 | Decimals = 9 | Minus signs = 0
+Confidence = 0.7 | Objects = 37 | Decimals = 9 | Minus signs = 0
+Confidence = 0.8 | Objects = 35 | Decimals = 7 | Minus signs = 0

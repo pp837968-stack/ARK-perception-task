@@ -1,0 +1,6 @@
+OUTPUT
+Name: serving_default_output_0_output
+Shape: [   1   19 8400]
+Data type: <class 'numpy.float32'>
+Index: 573
+Quantization: (0.0, 0)

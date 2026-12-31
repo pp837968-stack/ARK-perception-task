@@ -1,0 +1,4 @@
+direct: 12/12 initial grid checks matched. Direct model strings: 12/12.
+Same grid, first pair: 8.1 -> 0.9
+48 px simulated shift: stale value suppressed, second lock accepted (mock detector).
+500 repeats, alignment and 24 probes only: median 0.302 ms, p95 2.336 ms. No camera or detector in timing.

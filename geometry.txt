@@ -1,0 +1,4 @@
+geometry: 12/12 initial grid checks matched. Label boxes used to initialize. This is a geometry check only.
+Same grid, first pair: 8.1 -> 0.9
+48 px simulated shift: stale value suppressed, second lock accepted (mock detector).
+500 repeats, alignment and 24 probes only: median 0.291 ms, p95 0.520 ms. No camera or detector in timing.

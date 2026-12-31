@@ -1,0 +1,6 @@
+metric,original,int8
+Model size (MB),5.4948,3.1690
+Precision,0.9572,0.9547
+Recall,0.9848,0.9853
+mAP50,1.0000,1.0000
+mAP50-95,0.7871,0.7810

@@ -1,0 +1,4 @@
+Wide-shot estimate (pixels): 428.81, 265.46
+Closest approach: 8.2430 s, projected separation: 2.38 px
+Velocities (px/s): A [259.25776806 -33.7178404 ], B [-245.19492323  -45.8413361 ]
+Frame 218 forecast errors at 222 (px): A 53.31, B 36.83
